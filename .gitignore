@@ -1,0 +1,6 @@
+drive/
+data/
+.config/
+sample_data/
+__pycache__/
+.ipynb_checkpoints/
